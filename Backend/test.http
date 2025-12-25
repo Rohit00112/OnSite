@@ -1,0 +1,18 @@
+POST http://192.168.20.180:3098/api/user/signUp
+Content-Type: application/json
+
+{
+    "name": "Sujan Subedi",
+    "email": "sujan1@example.com",
+    "password": "Password@123",
+    "confirmPassword": "Password@123"
+}
+
+
+GET http://192.168.20.180:3098/api/user/login
+Content-Type: application/json
+
+{
+    "email": "sujan@example.com",
+    "password": "Password@123"
+}
